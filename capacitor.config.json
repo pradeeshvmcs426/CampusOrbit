@@ -1,0 +1,8 @@
+{
+  "appId": "com.campusorbit.app",
+  "appName": "CampusOrbit",
+  "webDir": "www",
+  "server": {
+    "androidScheme": "https"
+  }
+}
